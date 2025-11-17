@@ -1,0 +1,209 @@
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #e8feff;
+  padding: 20px;
+  min-width: 1200px;
+}
+
+header {
+  display: flex;
+  color: #123e72;
+  padding-left: 11px;
+}
+
+header input {
+  margin-left: 717px;
+  margin-top: 10px;
+  padding: 8px;
+  border: solid 1px #0052b4;
+  border-radius: 10px;
+  width: 280px;
+  height: 10px;
+}
+
+.main {
+  display: flex;
+  border-radius: 5px;
+  background-color: #0052b4;
+  padding: 15px;
+  color: white;
+}
+
+.main p {
+  margin-top: 40px;
+}
+
+.main h1 {
+  display: flex;
+  margin-top: 2px;
+}
+
+.foto {
+  width: 500px;
+}
+
+.foto img {
+  border-radius: 140px;
+  width: 150px;
+  height: 150px;
+  border: 3px solid white;
+  margin-left: 70px;
+  margin-top: 14px;
+}
+
+.nav {
+  background-color: #0a4daa;
+  border-radius: 4px;
+  color: white;
+}
+
+.nav div {
+  margin-top: 32px;
+  padding: 15px;
+  transition: 0.2s;
+}
+
+.nav div a {
+  margin-left: 85px;
+  font-weight: bold;
+}
+
+.nav div:hover {
+  background-color: #003a80; 
+  transform: scale(1.03);
+  cursor: pointer;
+}
+
+.klik-item {
+  transition: 0.2s;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.klik-item:hover {
+  background-color: #c6ddfc;
+  transform: scale(1.02);
+}
+
+.klik-item:active {
+  background-color: #c6ddfc;
+  transform: scale(0.98);
+}
+
+.active-box {
+  background-color: #f3ef04ad !important;
+}
+
+.aside {
+  padding-top: 30px;
+  border-radius: 5px;
+  background-color: white;
+  padding: 20px;
+  width: 100%;
+  max-width: 400px;
+  object-fit: contain;
+ 
+}
+
+.aside img {
+  margin-top: 50px;
+  width:400px;
+  object-fit: contain;
+}
+
+.section1 {
+  border-radius: 5px;
+  background-color:  white;
+  padding: 10px;
+}
+
+.section1 div {
+  background-color: #f0f7ff;
+  margin-top: 10px;
+  border-radius: 5px;
+  padding: 15px;
+}
+
+.section1 div p {
+  color: #0052b4;
+  margin-top: 7px;
+}
+
+.section2 {
+  background-color: white;
+  margin-top: 0px;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+.section2 div {
+  background-color: #f0f7ff;
+  margin-top: 10px;
+  border-radius: 5px;
+  padding: 15px;
+}
+
+.section2 div p {
+  color: #0052b4;
+  margin-top: 7px;
+  font-family: 'Arial Narrow Bold', ;
+  font-size: medium;
+  
+}
+
+.footer {
+  background-color: white;
+  border-radius: 5px;
+  padding: 15px;
+}
+
+.footer div {
+  display: flex;
+  background-color: #f0f7ff;
+  border-radius: 5px;
+  margin-top: 10px;
+  padding: 25px;
+}
+
+.footer div .p {
+  color: black;
+  font-weight: bold ;
+}
+
+.footer div p {
+  color: black;
+  margin-left: 5px;
+}
+
+.footer div a {
+  font-weight: bold;
+  color: #0052b4;
+  margin-left: 10px;
+}
+
+main {
+  display: grid;
+  grid-template-areas: 
+  'nav main main main'
+  'nav aside section1 section2'
+  'nav footer footer footer';
+  grid-template-columns: 1.7fr 1.9fr 1.2fr 1.8fr;
+  grid-template-rows: 1fr 1.9fr 1.5fr;
+  margin-top: 10px;
+  gap: 25px;
+  padding: 15px;
+  
+}
+
+.nav { grid-area: nav;}
+.main { grid-area: main;}
+.aside { grid-area: aside;}
+.section1 { grid-area: section1;}
+.section2 { grid-area: section2;}
+.footer { grid-area:footer;}

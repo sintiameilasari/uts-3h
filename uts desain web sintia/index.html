@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UTS SINTIA ARTIKA MEILA SARI</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Royal Dashboard</h1>
+    <input type="text" placeholder="Cari Kelas, Dokumen, Aktivitas Dll...">
+  </header>
+  
+  <main>
+    <div class="nav">
+  <div class="klik-item" onclick="reset()"><a>Home</a></div>
+  <div class="klik-item" onclick="GantiNama()"><a>Mahasiswa</a></div>
+  <div class="klik-item" onclick="GantiKelas()"><a>Kelas</a></div>
+  <div class="klik-item" onclick="aktifkanProgresAktivitas()"><a>Aktivitas</a></div>
+  <div class="klik-item" onclick="bukaStatistik()"><a>Statistik</a></div>
+  <div class="klik-item" onclick="bukaLampiran()"><a>Dokumen</a></div>
+  <div class="klik-item"><a style="color: #a9f3fd;">Setting</a></div>
+  <div class="klik-item"><a style="color: #fdff9c;">Sign Out</a></div>
+</div>
+
+  <div class="main" >
+    <div>
+    <h1 id="nama">Selamat Datang, Nama Mahasiswa</h1>
+    <h1 id="Kelas">Kelas</h1>
+    <p>Kamu memiliki Statistik, 3 Progres Kelas, 4 Aktifitas Selanjutnya dan 3 Lampiran
+    Dokumen yang ada pada aplikasi ini.</p>
+    </div>
+    <div class="foto">
+    <img src="pas foto sintia.jpg" alt="">
+    </div>
+  </div>
+
+    <div class="aside" id="statistikBox">
+      <h3>Statistik Mahasiswa</h3>
+      <img src="Chart.svg" alt="">
+    </div>
+
+    <div class="section1" id="progresBox">
+      <h3>Progres kelas</h3>
+      <div class="klik-item" onclick="infoKlik('Matakuliah A - 78 Pendaftar')">
+        <h5>Mata Kuliah A</h5>
+          <p>78 Pendaftaran</p>
+      </div>
+      <div class="klik-item" onclick="infoKlik('Matakuliah B - 30 Pendaftar')">
+        <h5>Mata Kuliah B</h5>
+        <p>30 Pendaftaran</p>
+      </div>
+      <div class="klik-item" onclick="infoKlik('Matakuliah C - 40 Pendaftar')">
+        <h5>Mata Kuliah C</h5>
+        <p>40 Pendaftaran</p>
+      </div>
+      <div class="klik-item" onclick="infoKlik('Matakuliah D - 10 Pendaftar')">
+        <h5>Mata Kuliah D</h5>
+        <p>10 Pendaftaran</p>
+      </div>
+    </div>
+
+    <div class="section2" id="aktivitasBox">
+      <h3>Aktivitas Selanjutnya</h3>
+      <div class="klik-item" onclick="infoKlik('Perkuliahan 1 - Senin')">
+        <h5>Perkuliahan Daring 1</h5>
+        <p>Senin, 15 Januari 2025</p>
+      </div>
+      <div class="klik-item" onclick="infoKlik('Perkuliahan 2 - Selasa')">
+        <h5>Perkuliahan Daring 2</h5>
+        <p>Selasa, 15 Februari 2025</p>
+      </div>
+      <div class="klik-item" onclick="infoKlik('Perkuliahan 3 - Rabu')">
+        <h5>Perkuliahan Daring 3</h5>
+        <p>Rabu, 15 Maret 2025</p>
+      </div>
+      <div class="klik-item" onclick="infoKlik('Perkuliahan 4 - Kamis')">
+        <h5>Perkuliahan Daring 4</h5>
+        <p>Kamis, 15 April 2025</p>
+      </div>
+    </div>
+
+    <div class="footer" id="lampiranBox">
+      <h3>Lampiran</h3>
+      <div class="klik-item" onclick="infoKlik('Lampiran Dokumen 1 - A')">
+        <p class="p">Lampiran Dokumen 1 -</p> 
+        <p>Matakuliah A | Tugas Bersama Perkuliahan Daring |</p> 
+        <a href="">Lihat Dokumen</a></h5>
+      </div>
+      <div class="klik-item" onclick="infoKlik('Lampiran Dokumen 1 - B')">
+        <p class="p">Lampiran Dokumen 2 -</p> 
+        <p>Matakuliah B | Tugas Bersama Perkuliahan Daring | </p> 
+        <a href="">Lihat Dokumen</a></h5>
+      </div>
+      <div class="klik-item" onclick="infoKlik('Lampiran Dokumen 3 - C')">
+        <p class="p">Lampiran Dokumen 3 -</p> 
+        <p>Matakuliah C | Tugas Bersama Perkuliahan Daring |</p> 
+        <a href="">Lihat Dokumen</a></h5>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
+ 
